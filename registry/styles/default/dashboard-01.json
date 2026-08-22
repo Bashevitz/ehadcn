@@ -9,7 +9,7 @@
     "@dnd-kit/modifiers",
     "@dnd-kit/sortable",
     "@dnd-kit/utilities",
-    "@tanstack/react-table@^8.0.0",
+    "@tanstack/react-table@^8.1.4",
     "zod"
   ],
   "registryDependencies": [
@@ -101,7 +101,5 @@
       "target": ""
     }
   ],
-  "categories": [
-    "dashboard"
-  ]
+  "categories": ["dashboard"]
 }

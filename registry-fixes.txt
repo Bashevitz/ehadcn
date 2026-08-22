@@ -1,0 +1,3 @@
+w-[--sidebar-width] → w-(--sidebar-width)
+w-[--sidebar-width-icon] → w-(--sidebar-width-icon)
+@tanstack/react-table@^8.0.0 → @tanstack/react-table@^8.1.4
